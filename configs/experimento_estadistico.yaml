@@ -1,0 +1,64 @@
+# Protocolo experimental para el artículo.
+#
+# - 5 semillas de entrenamiento (42-46).
+# - 10 semillas de prueba (42-51); las 5 primeras coinciden con las de
+#   entrenamiento (evaluación "in-sample") y 47-51 son no vistas.
+# - Cada modelo entrenado se evalúa en las 10 rutas.
+# - Controles: ciclo fijo con cuatro verdes (10/20/30/40 s) y Max-Pressure.
+#   Cada verde es una línea base independiente: no se selecciona el "mejor".
+
+Experiment:
+  Route_dir: 'interseccion/rutas'
+  Route_pattern: 'ruta_seed_{seed}.rou.xml'
+  Train_seeds: [42, 43, 44, 45, 46]
+  Test_seeds: [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+  Train_episodes: 10
+  Output_root: 'output/experimentos'
+
+  Environment:
+    Net_file: 'interseccion/nueva_interseccion.net.xml'
+    Num_seconds: 7200
+    Min_green: 5
+    Max_green: 60
+    Yellow_time: 3
+    Delta_time: 5
+
+  # Hiperparámetros de SARSA (los mismos de los YAML de entrenamiento).
+  Hyperparameters:
+    Alpha: 0.00005
+    Gamma: 0.5
+    Epsilon: 0.01
+    FourierOrder: 7
+    Lambda: 0.999
+
+  # Pesos de la recompensa combinada ya optimizados en los resultados previos.
+  Architectures:
+    multi:
+      Mode: 'multi'
+      w1: 6.0
+      w2: 0.3
+    single:
+      Mode: 'single'
+      w1: 3.0
+      w2: 0.0
+
+  Rewards:
+    pressure:
+      Reward_fn: 'pressure'
+    diff_waiting:
+      Reward_fn: 'diff-waiting-time'
+    combined:
+      Reward_fn: 'combined_reward_weighted'
+
+  # Línea base: un ciclo fijo por duración de verde. El net tiene 4 verdes y
+  # 4 amarillas, así que el ciclo completo es 4 * (verde + 3) -> 52, 92, 132
+  # y 172 s. Los cuatro se reportan por separado, sobre las mismas rutas y
+  # métricas.
+  Fixed_cycle:
+    Green_durations: [10, 20, 30, 40]
+    Yellow_time: 3
+
+  # Control adicional. Se ejecuta igual que el resto, pero su inclusión en el
+  # artículo se decide después de ver los resultados.
+  Max_pressure:
+    include_in_report: false

@@ -1,0 +1,28 @@
+Agent_settings:
+  Mode: 'single'
+
+  Output_csv: 'output/csv/prueba/single'
+  Output_model: 'output/models/prueba/single'
+
+  Environment:
+    Net_file: 'interseccion/nueva_interseccion.net.xml'
+    Route_file: 'interseccion/nueva_interseccion_entrenamiento(42).rou.xml'
+    Gui: False
+    Num_seconds: 3600
+    Min_green: 5
+    Max_green: 60
+    Yellow_time: 3
+    Delta_time: 5
+    w1: 0.0
+    w2: 1.0
+
+  Instances:
+    SARSA_run_1:
+      Agent_type: 'SARSA'
+      Runs: 1
+      Alpha: 0.00005
+      Gamma: 0.5
+      Epsilon: 0.01
+      FourierOrder: 7
+      Lambda: 0.999
+      # Model: 'output/models/entrenamiento/single/SARSA_run_1.pkl'

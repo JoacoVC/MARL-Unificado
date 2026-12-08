@@ -1,0 +1,11 @@
+# Normaliza finales de línea en el índice y evita diffs espurios
+* text=auto
+
+# Binarios
+*.pkl binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.zip binary

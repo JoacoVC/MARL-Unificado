@@ -1,0 +1,33 @@
+Agent_settings:
+  Mode: 'multi'
+
+  Output_csv: 'output/csv/pesos/multi'
+  Output_model: 'output/models/pesos/multi'
+
+  Environment:
+    Net_file: 'interseccion/nueva_interseccion.net.xml'
+    Route_file: 'interseccion/nueva_interseccion_entrenamiento(42).rou.xml'
+    Gui: False
+    Num_seconds: 7200
+    Min_green: 5
+    Max_green: 60
+    Yellow_time: 3
+    Delta_time: 5
+    # Estos valores se sobrescriben con cada punto de la grilla de abajo.
+    w1: 0.0
+    w2: 1.0
+
+  Instances:
+    SARSA_run_1:
+      Agent_type: 'SARSA'
+      Runs: 10
+      Alpha: 0.00005
+      Gamma: 0.5
+      Epsilon: 0.01
+      FourierOrder: 7
+      Lambda: 0.999
+
+  # Grilla de búsqueda: se entrena/evalúa para cada (w1, w2).
+  Optimization:
+    w1: [6]
+    w2: [0.8, 0.9, 1.0]

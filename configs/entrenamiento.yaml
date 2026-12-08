@@ -1,0 +1,35 @@
+Agent_settings:
+  # 'multi'  = 2 agentes SARSA, uno por semáforo (comparten la fase del vecino)
+  # 'single' = 1 agente SARSA conjunto para los 2 semáforos
+  Mode: 'multi'
+
+  Output_csv: 'output/csv/entrenamiento/multi'
+  Output_model: 'output/models/entrenamiento/multi'
+
+  Environment:
+    Net_file: 'interseccion/nueva_interseccion.net.xml'
+    Route_file: 'interseccion/nueva_interseccion_entrenamiento(42).rou.xml'
+    Gui: False
+    Num_seconds: 7200
+    Min_green: 5
+    Max_green: 60
+    Yellow_time: 3
+    Delta_time: 5
+    # Pesos de la recompensa: w1 * diff_waiting_time - w2 * pressure
+    w1: 0.0
+    w2: 1.0
+
+  Instances:
+    SARSA_run_1:
+      Agent_type: 'SARSA'
+      Runs: 10
+      Alpha: 0.00005
+      Gamma: 0.5
+      Epsilon: 0.01
+      FourierOrder: 7
+      Lambda: 0.999
+    # Para comparar contra ciclo fijo, descomenta (no mezclar con SARSA en el
+    # mismo Runner: usa otro YAML y otra corrida).
+    # Fixed_run:
+    #   Agent_type: 'FIXED'
+    #   Runs: 1

@@ -1,0 +1,36 @@
+# Resultados y artefactos generados (se regeneran con experimentos.py)
+output/
+Graficas/
+*.log
+
+# Modelos entrenados (pesados y reproducibles)
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+.conda/
+
+# SUMO
+*.sumocfg
+sumo_logs/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Copias locales del manuscrito
+DOCUMENTO/copia *.docx
+~$*.docx
+
+# Manuscrito y registro de revisión (no se publican en el repositorio)
+DOCUMENTO/Articulo_revisado.docx
+DOCUMENTO/cambios_revision.md

@@ -1,0 +1,29 @@
+Agent_settings:
+  Mode: 'multi'
+
+  Output_csv: 'output/csv/prueba/multi'
+  Output_model: 'output/models/prueba/multi'
+
+  Environment:
+    Net_file: 'interseccion/nueva_interseccion.net.xml'
+    Route_file: 'interseccion/nueva_interseccion_entrenamiento(42).rou.xml'
+    Gui: False
+    Num_seconds: 3600
+    Min_green: 5
+    Max_green: 60
+    Yellow_time: 3
+    Delta_time: 5
+    w1: 0.0
+    w2: 1.0
+
+  Instances:
+    SARSA_run_1:
+      Agent_type: 'SARSA'
+      Runs: 1
+      Alpha: 0.00005
+      Gamma: 0.5
+      Epsilon: 0.01
+      FourierOrder: 7
+      Lambda: 0.999
+      # Para evaluar un modelo ya entrenado (sin aprender, usa --eval):
+      # Model: 'output/models/entrenamiento/multi/SARSA_run_1.pkl'

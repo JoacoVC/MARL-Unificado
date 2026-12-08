@@ -1,0 +1,36 @@
+train_seeds:
+- 42
+- 43
+- 44
+- 45
+- 46
+test_seeds: &id001
+- 42
+- 43
+- 44
+- 45
+- 46
+- 47
+- 48
+- 49
+- 50
+- 51
+route_dir: interseccion\rutas
+route_pattern: ruta_seed_{seed}.rou.xml
+generation:
+  net_file: interseccion\nueva_interseccion.net.xml
+  num_seconds: 7200
+  period: 1.5
+  binomial: 3
+  seeds: *id001
+files:
+  42: interseccion\rutas\ruta_seed_42.rou.xml
+  43: interseccion\rutas\ruta_seed_43.rou.xml
+  44: interseccion\rutas\ruta_seed_44.rou.xml
+  45: interseccion\rutas\ruta_seed_45.rou.xml
+  46: interseccion\rutas\ruta_seed_46.rou.xml
+  47: interseccion\rutas\ruta_seed_47.rou.xml
+  48: interseccion\rutas\ruta_seed_48.rou.xml
+  49: interseccion\rutas\ruta_seed_49.rou.xml
+  50: interseccion\rutas\ruta_seed_50.rou.xml
+  51: interseccion\rutas\ruta_seed_51.rou.xml
