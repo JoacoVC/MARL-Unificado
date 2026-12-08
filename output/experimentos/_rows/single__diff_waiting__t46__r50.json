@@ -1,0 +1,13 @@
+{
+  "method": "single__diff_waiting",
+  "architecture": "single",
+  "reward": "diff_waiting",
+  "train_seed": 46,
+  "test_seed": 50,
+  "control": "rl",
+  "optional": false,
+  "mean_waiting_time": 252.28680555555556,
+  "mean_stopped": 18.51597222222222,
+  "mean_speed": 5.909470129832117,
+  "n_steps": 1440
+}

@@ -1,0 +1,13 @@
+{
+  "method": "baseline__fixed_g40",
+  "architecture": "baseline",
+  "reward": "fixed",
+  "train_seed": -1,
+  "test_seed": 51,
+  "control": "fixed_g40",
+  "optional": false,
+  "mean_waiting_time": 8680.040972222223,
+  "mean_stopped": 146.69722222222222,
+  "mean_speed": 1.626312669768825,
+  "n_steps": 1440
+}

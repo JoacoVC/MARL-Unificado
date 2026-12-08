@@ -1,0 +1,13 @@
+{
+  "method": "baseline__max_pressure",
+  "architecture": "baseline",
+  "reward": "max_pressure",
+  "train_seed": -1,
+  "test_seed": 47,
+  "control": "max_pressure",
+  "optional": true,
+  "mean_waiting_time": 513.4166666666666,
+  "mean_stopped": 25.08888888888889,
+  "mean_speed": 5.3578502532138685,
+  "n_steps": 1440
+}

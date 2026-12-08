@@ -1,0 +1,94 @@
+generated_at: '2026-12-07T08:40:22'
+config:
+  path: C:\Users\Joaco\Documents\Control Semaforico Multi-agente\MARL-Unificado\configs\experimento_estadistico.yaml
+  sha256: 33f73ca05d9bbd8107158c8ac7b747c3f71d8838494c65fe692c877d8ef2f71d
+software:
+  python: 3.10.22
+  platform: Windows-10-10.0.26200-SP0
+  sumo: Eclipse SUMO sumo 1.29.0
+  sumo_rl: 1.4.5
+  sumo_home: C:\Program Files\SUMO
+design:
+  train_seeds:
+  - 42
+  - 43
+  - 44
+  - 45
+  - 46
+  test_seeds:
+  - 42
+  - 43
+  - 44
+  - 45
+  - 46
+  - 47
+  - 48
+  - 49
+  - 50
+  - 51
+  train_episodes: 10
+  num_seconds: 7200
+  delta_time: 5
+  yellow_time: 3
+  min_green: 5
+  max_green: 60
+  max_green_enforced_by_agent: true
+  max_green_note: 'sumo-rl 1.4.5 guarda max_green pero no lo aplica. El límite se
+    impone en SarsaAgent._apply_max_green y en MaxPressureAgent._select_phase: se
+    mide el verde transcurrido (time_since_last_phase_change - Yellow_time) y al alcanzar
+    Max_green se pasa a la fase verde siguiente en orden cíclico. La acción forzada
+    es la que se envía al entorno y con la que aprende el agente.'
+methods:
+  multi__pressure:
+    mode: multi
+    reward_fn: pressure
+    weights_applied: false
+  multi__diff_waiting:
+    mode: multi
+    reward_fn: diff-waiting-time
+    weights_applied: false
+  multi__combined:
+    mode: multi
+    reward_fn: combined_reward_weighted
+    weights_applied: true
+    w1: 6.0
+    w2: 0.3
+  single__pressure:
+    mode: single
+    reward_fn: pressure
+    weights_applied: false
+  single__diff_waiting:
+    mode: single
+    reward_fn: diff-waiting-time
+    weights_applied: false
+  single__combined:
+    mode: single
+    reward_fn: combined_reward_weighted
+    weights_applied: true
+    w1: 3.0
+    w2: 0.0
+methods_note: w1/w2 solo intervienen en combined_reward_weighted; las recompensas
+  nativas de sumo-rl (pressure, diff-waiting-time) no los leen, aunque el YAML los
+  declare por arquitectura
+baselines:
+  green_durations:
+  - 10
+  - 20
+  - 30
+  - 40
+  yellow_time: 3
+  max_pressure:
+    executed: true
+    include_in_report: false
+routes:
+  ruta_seed_42.rou.xml: 8e4140625fd75b505f323e9afb074b81079e9ab14e7bd83c2bf79e807c18e2ab
+  ruta_seed_43.rou.xml: a171698c477d5ae080cd75bf4a5e73c22048638c3d2c52c1c1c8dffed7cd43ad
+  ruta_seed_44.rou.xml: e6487b75b5df69abf5f2c8671727ea143ae7a56c526e2ff37c627cb7b33ba031
+  ruta_seed_45.rou.xml: 396e5d3e9d797e0afb986629f8f7b9024fc57e9d3617ec804632ce92c0873b14
+  ruta_seed_46.rou.xml: d4d76a558ea7610123702ebb8f98e4d604e5995424c55b44c42697d32b0ba6f9
+  ruta_seed_47.rou.xml: 90ba5698b508bb39fbbbd345fd0910e65ae8e1b80a531fbc2e9b3646f5c1c698
+  ruta_seed_48.rou.xml: 9974f073bf1c812d8acbfc9df4f07b1433e45118ac1038a0c1e9d7933cc0e232
+  ruta_seed_49.rou.xml: 4c555df866674596ea0250164024e099118438781e86d117367a233822194a84
+  ruta_seed_50.rou.xml: db42007f7ad42a8b0134856b23402630b6a6ac7232e8653523de39c8b8eabac9
+  ruta_seed_51.rou.xml: c41b38a300a18eebef575d6d807892c1e472fb9bc08314ba0e986878b2a48bb9
+jobs: 8

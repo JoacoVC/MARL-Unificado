@@ -1,0 +1,13 @@
+{
+  "method": "single__combined",
+  "architecture": "single",
+  "reward": "combined",
+  "train_seed": 45,
+  "test_seed": 44,
+  "control": "rl",
+  "optional": false,
+  "mean_waiting_time": 281.93958333333336,
+  "mean_stopped": 19.969444444444445,
+  "mean_speed": 5.786306547759889,
+  "n_steps": 1440
+}

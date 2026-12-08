@@ -1,0 +1,13 @@
+{
+  "method": "single__pressure",
+  "architecture": "single",
+  "reward": "pressure",
+  "train_seed": 45,
+  "test_seed": 50,
+  "control": "rl",
+  "optional": false,
+  "mean_waiting_time": 696072.3298611111,
+  "mean_stopped": 214.94027777777777,
+  "mean_speed": 0.6451204439522287,
+  "n_steps": 1440
+}

@@ -1,0 +1,100 @@
+method,architecture,reward,control,family,subset,n,n_routes,n_seeds,metric,metric_label,mean,std,ci95_low,ci95_high
+baseline__fixed_g10,baseline,fixed,fixed_g10,baseline,todas,10,10,1,mean_waiting_time,Espera media total (s),12030.513541666667,3002.044781094778,9882.980075424264,14178.04700790907
+baseline__fixed_g10,baseline,fixed,fixed_g10,baseline,todas,10,10,1,mean_stopped,Vehículos detenidos (media),129.88680555555555,8.971900722367389,123.46869441396827,136.30491669714283
+baseline__fixed_g10,baseline,fixed,fixed_g10,baseline,todas,10,10,1,mean_speed,Velocidad media (m/s),1.5406548626839387,0.09121435433521208,1.4754040443849772,1.6059056809829002
+baseline__fixed_g20,baseline,fixed,fixed_g20,baseline,todas,10,10,1,mean_waiting_time,Espera media total (s),7587.087638888888,1432.3041878517342,6562.478946633129,8611.696331144647
+baseline__fixed_g20,baseline,fixed,fixed_g20,baseline,todas,10,10,1,mean_stopped,Vehículos detenidos (media),128.01256944444444,6.038163065022575,123.69312779639682,132.33201109249205
+baseline__fixed_g20,baseline,fixed,fixed_g20,baseline,todas,10,10,1,mean_speed,Velocidad media (m/s),1.7491350651164983,0.06615267062841398,1.7018122953328902,1.7964578349001064
+baseline__fixed_g30,baseline,fixed,fixed_g30,baseline,todas,10,10,1,mean_waiting_time,Espera media total (s),6430.126666666666,353.6956696063757,6177.108026795575,6683.145306537757
+baseline__fixed_g30,baseline,fixed,fixed_g30,baseline,todas,10,10,1,mean_stopped,Vehículos detenidos (media),144.83541666666667,6.578694385793698,140.12930220540244,149.5415311279309
+baseline__fixed_g30,baseline,fixed,fixed_g30,baseline,todas,10,10,1,mean_speed,Velocidad media (m/s),1.636936877169833,0.07483695855550776,1.5834017420439872,1.6904720122956787
+baseline__fixed_g40,baseline,fixed,fixed_g40,baseline,todas,10,10,1,mean_waiting_time,Espera media total (s),8739.224652777779,661.4412327654267,8266.05809901359,9212.391206541968
+baseline__fixed_g40,baseline,fixed,fixed_g40,baseline,todas,10,10,1,mean_stopped,Vehículos detenidos (media),148.45423611111113,9.953848020325456,141.33368218861295,155.5747900336093
+baseline__fixed_g40,baseline,fixed,fixed_g40,baseline,todas,10,10,1,mean_speed,Velocidad media (m/s),1.649553908615177,0.10217855725804048,1.5764597720367126,1.7226480451936412
+baseline__max_pressure,baseline,max_pressure,max_pressure,baseline,todas,10,10,1,mean_waiting_time,Espera media total (s),473.9743055555556,47.40355359950828,440.0638461197589,507.88476499135226
+baseline__max_pressure,baseline,max_pressure,max_pressure,baseline,todas,10,10,1,mean_stopped,Vehículos detenidos (media),23.334027777777774,1.8288090393947691,22.025776601712824,24.642278953842723
+baseline__max_pressure,baseline,max_pressure,max_pressure,baseline,todas,10,10,1,mean_speed,Velocidad media (m/s),5.557728571807319,0.20758995792224405,5.409227661793812,5.7062294818208255
+multi__combined,multi,combined,rl,rl,todas,50,10,5,mean_waiting_time,Espera media total (s),327.6,32.120673335128195,318.47140564175106,336.728594358249
+multi__combined,multi,combined,rl,rl,todas,50,10,5,mean_stopped,Vehículos detenidos (media),23.221888888888888,1.8413786456118941,22.698574868029002,23.745202909748773
+multi__combined,multi,combined,rl,rl,todas,50,10,5,mean_speed,Velocidad media (m/s),5.302591969428286,0.2204370829165338,5.239944443628755,5.365239495227816
+multi__diff_waiting,multi,diff_waiting,rl,rl,todas,50,10,5,mean_waiting_time,Espera media total (s),282.1645,28.277883459503524,274.1280144407344,290.2009855592656
+multi__diff_waiting,multi,diff_waiting,rl,rl,todas,50,10,5,mean_stopped,Vehículos detenidos (media),20.444736111111112,1.544750935971229,20.005722752584003,20.88374946963822
+multi__diff_waiting,multi,diff_waiting,rl,rl,todas,50,10,5,mean_speed,Velocidad media (m/s),5.700565836462923,0.19701358812051403,5.644575194229142,5.756556478696704
+multi__pressure,multi,pressure,rl,rl,todas,50,10,5,mean_waiting_time,Espera media total (s),335497.2661944445,142499.07830150344,294999.47623011743,375995.05615877156
+multi__pressure,multi,pressure,rl,rl,todas,50,10,5,mean_stopped,Vehículos detenidos (media),146.778625,33.13604985074773,137.36146382886776,156.19578617113226
+multi__pressure,multi,pressure,rl,rl,todas,50,10,5,mean_speed,Velocidad media (m/s),1.2913575350426776,0.37598248769456877,1.184504494318419,1.398210575766936
+single__combined,single,combined,rl,rl,todas,50,10,5,mean_waiting_time,Espera media total (s),334.06486111111116,54.3757069991077,318.6114561666076,349.51826605561473
+single__combined,single,combined,rl,rl,todas,50,10,5,mean_stopped,Vehículos detenidos (media),22.475125,2.4623115586386617,21.7753437977841,23.174906202215897
+single__combined,single,combined,rl,rl,todas,50,10,5,mean_speed,Velocidad media (m/s),5.467245183448263,0.28328157153008454,5.386737451599524,5.547752915297002
+single__diff_waiting,single,diff_waiting,rl,rl,todas,50,10,5,mean_waiting_time,Espera media total (s),334.06486111111116,54.3757069991077,318.6114561666076,349.51826605561473
+single__diff_waiting,single,diff_waiting,rl,rl,todas,50,10,5,mean_stopped,Vehículos detenidos (media),22.475125,2.4623115586386617,21.7753437977841,23.174906202215897
+single__diff_waiting,single,diff_waiting,rl,rl,todas,50,10,5,mean_speed,Velocidad media (m/s),5.467245183448263,0.28328157153008454,5.386737451599524,5.547752915297002
+single__pressure,single,pressure,rl,rl,todas,50,10,5,mean_waiting_time,Espera media total (s),487616.69413888885,206125.61307450756,429036.4430659843,546196.9452117934
+single__pressure,single,pressure,rl,rl,todas,50,10,5,mean_stopped,Vehículos detenidos (media),198.67191666666665,13.868941607049928,194.73040707288916,202.61342626044413
+single__pressure,single,pressure,rl,rl,todas,50,10,5,mean_speed,Velocidad media (m/s),0.7704293264715447,0.10674842777675636,0.7400917589682775,0.8007668939748119
+baseline__fixed_g10,baseline,fixed,fixed_g10,baseline,vistas,5,5,1,mean_waiting_time,Espera media total (s),13241.611944444443,2877.021309035533,9669.318162949949,16813.905725938937
+baseline__fixed_g10,baseline,fixed,fixed_g10,baseline,vistas,5,5,1,mean_stopped,Vehículos detenidos (media),128.6448611111111,9.142496354023514,117.29295253461092,139.9967696876113
+baseline__fixed_g10,baseline,fixed,fixed_g10,baseline,vistas,5,5,1,mean_speed,Velocidad media (m/s),1.5607422591258016,0.08182759432671344,1.4591398811906986,1.6623446370609045
+baseline__fixed_g20,baseline,fixed,fixed_g20,baseline,vistas,5,5,1,mean_waiting_time,Espera media total (s),7761.16861111111,1351.1751220634105,6083.463106776394,9438.874115445828
+baseline__fixed_g20,baseline,fixed,fixed_g20,baseline,vistas,5,5,1,mean_stopped,Vehículos detenidos (media),128.88777777777779,7.035010355923263,120.1526586918372,137.62289686371838
+baseline__fixed_g20,baseline,fixed,fixed_g20,baseline,vistas,5,5,1,mean_speed,Velocidad media (m/s),1.751723840205812,0.0799320553831237,1.6524750847341576,1.8509725956774663
+baseline__fixed_g30,baseline,fixed,fixed_g30,baseline,vistas,5,5,1,mean_waiting_time,Espera media total (s),6450.100138888889,366.62432647692725,5994.875911836784,6905.324365940994
+baseline__fixed_g30,baseline,fixed,fixed_g30,baseline,vistas,5,5,1,mean_stopped,Vehículos detenidos (media),145.23958333333331,7.071395015093614,136.459286726014,154.01987994065263
+baseline__fixed_g30,baseline,fixed,fixed_g30,baseline,vistas,5,5,1,mean_speed,Velocidad media (m/s),1.6353986477300482,0.08341859255422444,1.531820784574639,1.7389765108854573
+baseline__fixed_g40,baseline,fixed,fixed_g40,baseline,vistas,5,5,1,mean_waiting_time,Espera media total (s),8758.455833333333,818.2801646083242,7742.426812494926,9774.484854171742
+baseline__fixed_g40,baseline,fixed,fixed_g40,baseline,vistas,5,5,1,mean_stopped,Vehículos detenidos (media),148.70027777777779,12.592259877608603,133.06492203172542,164.33563352383015
+baseline__fixed_g40,baseline,fixed,fixed_g40,baseline,vistas,5,5,1,mean_speed,Velocidad media (m/s),1.6483921988713468,0.12269493532999105,1.4960463149101575,1.8007380828325361
+baseline__max_pressure,baseline,max_pressure,max_pressure,baseline,vistas,5,5,1,mean_waiting_time,Espera media total (s),485.48666666666657,34.521234108292944,442.6228931008353,528.3504402324978
+baseline__max_pressure,baseline,max_pressure,max_pressure,baseline,vistas,5,5,1,mean_stopped,Vehículos detenidos (media),23.88,1.179867589577401,22.415000891374284,25.344999108625714
+baseline__max_pressure,baseline,max_pressure,max_pressure,baseline,vistas,5,5,1,mean_speed,Velocidad media (m/s),5.5072502890780575,0.12387299567037602,5.3534416500045,5.661058928151615
+multi__combined,multi,combined,rl,rl,vistas,25,5,5,mean_waiting_time,Espera media total (s),336.76925000000006,25.095897457394607,326.41017266698384,347.1283273330163
+multi__combined,multi,combined,rl,rl,vistas,25,5,5,mean_stopped,Vehículos detenidos (media),23.801611111111114,1.4854477215469655,23.188448427936233,24.414773794285995
+multi__combined,multi,combined,rl,rl,vistas,25,5,5,mean_speed,Velocidad media (m/s),5.242841429304426,0.18277014995895288,5.167397619382662,5.31828523922619
+multi__diff_waiting,multi,diff_waiting,rl,rl,vistas,25,5,5,mean_waiting_time,Espera media total (s),291.7258611111111,22.16850792610149,282.57515078668706,300.87657143553514
+multi__diff_waiting,multi,diff_waiting,rl,rl,vistas,25,5,5,mean_stopped,Vehículos detenidos (media),20.926722222222224,1.0152784134808255,20.507635890775212,21.345808553669237
+multi__diff_waiting,multi,diff_waiting,rl,rl,vistas,25,5,5,mean_speed,Velocidad media (m/s),5.644028168938791,0.13066639271166575,5.590091732944645,5.697964604932936
+multi__pressure,multi,pressure,rl,rl,vistas,25,5,5,mean_waiting_time,Espera media total (s),331745.33600000007,146161.87232223773,271412.6803898551,392077.991610145
+multi__pressure,multi,pressure,rl,rl,vistas,25,5,5,mean_stopped,Vehículos detenidos (media),146.08847222222224,33.8848754726833,132.10148307241911,160.07546137202536
+multi__pressure,multi,pressure,rl,rl,vistas,25,5,5,mean_speed,Velocidad media (m/s),1.3070031293455855,0.38454261078874263,1.1482717410872716,1.4657345176038994
+single__combined,single,combined,rl,rl,vistas,25,5,5,mean_waiting_time,Espera media total (s),338.9048611111111,47.01223698433782,319.499163452933,358.3105587692892
+single__combined,single,combined,rl,rl,vistas,25,5,5,mean_stopped,Vehículos detenidos (media),22.819666666666667,2.098120321024116,21.95360516412983,23.685728169203504
+single__combined,single,combined,rl,rl,vistas,25,5,5,mean_speed,Velocidad media (m/s),5.431253343690855,0.24289423966386312,5.33099152931686,5.531515158064851
+single__diff_waiting,single,diff_waiting,rl,rl,vistas,25,5,5,mean_waiting_time,Espera media total (s),338.9048611111111,47.01223698433782,319.499163452933,358.3105587692892
+single__diff_waiting,single,diff_waiting,rl,rl,vistas,25,5,5,mean_stopped,Vehículos detenidos (media),22.819666666666667,2.098120321024116,21.95360516412983,23.685728169203504
+single__diff_waiting,single,diff_waiting,rl,rl,vistas,25,5,5,mean_speed,Velocidad media (m/s),5.431253343690855,0.24289423966386312,5.33099152931686,5.531515158064851
+single__pressure,single,pressure,rl,rl,vistas,25,5,5,mean_waiting_time,Espera media total (s),484632.92913888895,198804.78466712343,402570.34731504007,566695.5109627378
+single__pressure,single,pressure,rl,rl,vistas,25,5,5,mean_stopped,Vehículos detenidos (media),197.98841666666667,13.804247040569074,192.290303544389,203.68652978894434
+single__pressure,single,pressure,rl,rl,vistas,25,5,5,mean_speed,Velocidad media (m/s),0.7715943423626789,0.10535653345287387,0.7281053027923787,0.815083381932979
+baseline__fixed_g10,baseline,fixed,fixed_g10,baseline,no_vistas,5,5,1,mean_waiting_time,Espera media total (s),10819.41513888889,2886.7739756776323,7235.011822338418,14403.818455439361
+baseline__fixed_g10,baseline,fixed,fixed_g10,baseline,no_vistas,5,5,1,mean_stopped,Vehículos detenidos (media),131.12875000000003,9.678452934017281,119.11136343352115,143.1461365664789
+baseline__fixed_g10,baseline,fixed,fixed_g10,baseline,no_vistas,5,5,1,mean_speed,Velocidad media (m/s),1.5205674662420758,0.10495531215687964,1.3902482337166402,1.6508866987675115
+baseline__fixed_g20,baseline,fixed,fixed_g20,baseline,no_vistas,5,5,1,mean_waiting_time,Espera media total (s),7413.006666666666,1647.5526462004111,5367.299860734268,9458.713472599064
+baseline__fixed_g20,baseline,fixed,fixed_g20,baseline,no_vistas,5,5,1,mean_stopped,Vehículos detenidos (media),127.13736111111112,5.534196863571849,120.26574810664175,134.0089741155805
+baseline__fixed_g20,baseline,fixed,fixed_g20,baseline,no_vistas,5,5,1,mean_speed,Velocidad media (m/s),1.7465462900271838,0.05865584157978061,1.6737154432532266,1.8193771368011409
+baseline__fixed_g30,baseline,fixed,fixed_g30,baseline,no_vistas,5,5,1,mean_waiting_time,Espera media total (s),6410.153194444445,382.18537952803797,5935.607368044637,6884.699020844253
+baseline__fixed_g30,baseline,fixed,fixed_g30,baseline,no_vistas,5,5,1,mean_stopped,Vehículos detenidos (media),144.43125,6.853119027359988,135.9219788283219,152.9405211716781
+baseline__fixed_g30,baseline,fixed,fixed_g30,baseline,no_vistas,5,5,1,mean_speed,Velocidad media (m/s),1.6384751066096186,0.07507800187062788,1.545253454629785,1.7316967585894523
+baseline__fixed_g40,baseline,fixed,fixed_g40,baseline,no_vistas,5,5,1,mean_waiting_time,Espera media total (s),8719.993472222222,560.2482586762135,8024.353379367617,9415.633565076827
+baseline__fixed_g40,baseline,fixed,fixed_g40,baseline,no_vistas,5,5,1,mean_stopped,Vehículos detenidos (media),148.20819444444444,8.013214295576809,138.25847474373498,158.1579141451539
+baseline__fixed_g40,baseline,fixed,fixed_g40,baseline,no_vistas,5,5,1,mean_speed,Velocidad media (m/s),1.650715618359007,0.09183467993111329,1.5366878025019777,1.7647434342160364
+baseline__max_pressure,baseline,max_pressure,max_pressure,baseline,no_vistas,5,5,1,mean_waiting_time,Espera media total (s),462.46194444444444,59.43833999151679,388.6594975639829,536.264391324906
+baseline__max_pressure,baseline,max_pressure,max_pressure,baseline,no_vistas,5,5,1,mean_stopped,Vehículos detenidos (media),22.788055555555555,2.3211891205277047,19.905918591574043,25.670192519537068
+baseline__max_pressure,baseline,max_pressure,max_pressure,baseline,no_vistas,5,5,1,mean_speed,Velocidad media (m/s),5.608206854536579,0.27430989280969575,5.2676061362836455,5.948807572789513
+multi__combined,multi,combined,rl,rl,no_vistas,25,5,5,mean_waiting_time,Espera media total (s),318.43075,36.07636009267022,303.53916045919266,333.3223395408073
+multi__combined,multi,combined,rl,rl,no_vistas,25,5,5,mean_stopped,Vehículos detenidos (media),22.642166666666668,2.003973961902199,21.81496687116468,23.469366462168658
+multi__combined,multi,combined,rl,rl,no_vistas,25,5,5,mean_speed,Velocidad media (m/s),5.362342509552144,0.24159265400615518,5.262617963331505,5.462067055772784
+multi__diff_waiting,multi,diff_waiting,rl,rl,no_vistas,25,5,5,mean_waiting_time,Espera media total (s),272.6031388888889,30.833348282601897,259.8757582547613,285.3305195230165
+multi__diff_waiting,multi,diff_waiting,rl,rl,no_vistas,25,5,5,mean_stopped,Vehículos detenidos (media),19.96275,1.832257493329511,19.206431278997012,20.719068721002987
+multi__diff_waiting,multi,diff_waiting,rl,rl,no_vistas,25,5,5,mean_speed,Velocidad media (m/s),5.757103503987056,0.23561170390652705,5.659847772627975,5.854359235346138
+multi__pressure,multi,pressure,rl,rl,no_vistas,25,5,5,mean_waiting_time,Espera media total (s),339249.1963888889,141652.52371782748,280777.90839844826,397720.4843793295
+multi__pressure,multi,pressure,rl,rl,no_vistas,25,5,5,mean_stopped,Vehículos detenidos (media),147.46877777777777,33.05402256397527,133.82474785261604,161.1128077029395
+multi__pressure,multi,pressure,rl,rl,no_vistas,25,5,5,mean_speed,Velocidad media (m/s),1.2757119407397695,0.3744766916561105,1.121135559685316,1.4302883217942228
+single__combined,single,combined,rl,rl,no_vistas,25,5,5,mean_waiting_time,Espera media total (s),329.2248611111112,61.462816618556296,303.85425734858217,354.5954648736402
+single__combined,single,combined,rl,rl,no_vistas,25,5,5,mean_stopped,Vehículos detenidos (media),22.13058333333333,2.7801369212319966,20.982999214761396,23.278167451905265
+single__combined,single,combined,rl,rl,no_vistas,25,5,5,mean_speed,Velocidad media (m/s),5.50323702320567,0.3196000549722099,5.371312604454994,5.635161441956345
+single__diff_waiting,single,diff_waiting,rl,rl,no_vistas,25,5,5,mean_waiting_time,Espera media total (s),329.2248611111112,61.462816618556296,303.85425734858217,354.5954648736402
+single__diff_waiting,single,diff_waiting,rl,rl,no_vistas,25,5,5,mean_stopped,Vehículos detenidos (media),22.13058333333333,2.7801369212319966,20.982999214761396,23.278167451905265
+single__diff_waiting,single,diff_waiting,rl,rl,no_vistas,25,5,5,mean_speed,Velocidad media (m/s),5.50323702320567,0.3196000549722099,5.371312604454994,5.635161441956345
+single__pressure,single,pressure,rl,rl,no_vistas,25,5,5,mean_waiting_time,Espera media total (s),490600.4591388889,217264.74724265802,400917.9792735695,580282.9390042084
+single__pressure,single,pressure,rl,rl,no_vistas,25,5,5,mean_stopped,Vehículos detenidos (media),199.35541666666668,14.18376013647714,193.5006482378363,205.21018509549708
+single__pressure,single,pressure,rl,rl,no_vistas,25,5,5,mean_speed,Velocidad media (m/s),0.7692643105804106,0.11028339862927633,0.7237415610199279,0.8147870601408932

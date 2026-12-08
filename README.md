@@ -338,6 +338,53 @@ para que quede constancia de la ejecución que produjo los datos.
   entrada de `J18`, de modo que ambos agentes reciben señales contrapuestas
   sobre los mismos vehículos.
 
+## Datos y modelos incluidos
+
+El repositorio incluye la salida completa del protocolo final para que se pueda
+revisar y reproducir sin reentrenar (~630 MB):
+
+- `output/experimentos/resultados.csv`: una fila por método, semilla de
+  entrenamiento y ruta (350 filas).
+- `output/experimentos/<metodo>/train/`: 300 CSV de entrenamiento, uno por
+  semilla, con la curva paso a paso.
+- `output/experimentos/<metodo>/test/`: 350 CSV de evaluación, uno por par
+  modelo-ruta.
+- `output/experimentos/<metodo>/models/seed_<s>/run.pkl`: los 30 modelos.
+- `output/experimentos/baseline__*`: las 50 corridas de control.
+- `output/experimentos/estadisticas/`: descriptivos, comparaciones y figuras.
+- `output/experimentos/_rows/`, `_logs/` y `manifest.yaml`: filas intermedias,
+  logs y procedencia de la ejecución.
+- `output/_diag_presion_invertida/`: comprobación del signo de la presión.
+
+Reevaluar con los modelos ya entrenados (omite lo que ya existe):
+
+```powershell
+python experimentos.py --config configs/experimento_estadistico.yaml --phase test --jobs 8
+```
+
+Forzar el recálculo (sobrescribe CSV y resultados):
+
+```powershell
+python experimentos.py --config configs/experimento_estadistico.yaml --phase test --force
+```
+
+Evaluar un modelo concreto en una ruta concreta con la plantilla incluida:
+
+```powershell
+python control_de_trafico.py --config configs/evaluar_modelo.yaml --eval
+```
+
+`configs/evaluar_modelo.yaml` apunta a `multi__diff_waiting`, semilla 42, ruta
+47; cambia `Mode`, `Route_file`, `Seed` y `Model` para otro caso. Reproduce la
+misma corrida que el protocolo porque usa la semilla de la ruta.
+
+Para lanzar semillas propias, edita `Train_seeds`/`Test_seeds` en el YAML y usa
+`--output-root output/prueba` para no mezclar los resultados nuevos con los
+publicados.
+
+La corrida anterior, sin límite de verde (`output/experimentos_v1_sin_maxgreen/`),
+no se incluye: no sustenta el artículo.
+
 ## Salidas
 
 - CSV: `output/csv/<grupo>/<instancia>/<instancia>_conn<conn>_ep<n>.csv`

@@ -1,0 +1,48 @@
+# Evaluar un modelo ya entrenado, sin reentrenar.
+#
+#   python control_de_trafico.py --config configs/evaluar_modelo.yaml --eval
+#
+# Cambia Mode, Route_file y Model según el caso. Los modelos del protocolo
+# están en output/experimentos/<metodo>/models/seed_<semilla>/run.pkl, por
+# ejemplo:
+#   output/experimentos/multi__diff_waiting/models/seed_42/run.pkl
+#   output/experimentos/single__combined/models/seed_43/run.pkl
+#
+# Mode debe coincidir con el modelo ('multi' o 'single'); el cargador valida
+# también que coincidan los IDs de los semáforos. El CSV de salida queda en
+# Output_csv/eval_run/.
+Agent_settings:
+  Mode: 'multi'
+
+  Output_csv: 'output/csv/evaluacion/multi'
+  Output_model: 'output/models/evaluacion/multi'
+
+  Environment:
+    Net_file: 'interseccion/nueva_interseccion.net.xml'
+    Route_file: 'interseccion/rutas/ruta_seed_47.rou.xml'
+    Gui: False
+    Num_seconds: 7200
+    Min_green: 5
+    Max_green: 60
+    Yellow_time: 3
+    Delta_time: 5
+    # Semilla de SUMO: el protocolo usa el número de ruta.
+    Sumo_seed: 47
+    # Los pesos solo importan si el modelo se entrenó con la recompensa
+    # combinada; se declaran aquí para que la recompensa coincida.
+    w1: 6.0
+    w2: 0.3
+
+  Instances:
+    eval_run:
+      Agent_type: 'SARSA'
+      Runs: 1
+      # Mismos hiperparámetros con los que se entrenó.
+      Alpha: 0.00005
+      Gamma: 0.5
+      Epsilon: 0.01
+      FourierOrder: 7
+      Lambda: 0.999
+      # El protocolo usa como semilla el número de ruta.
+      Seed: 47
+      Model: 'output/experimentos/multi__diff_waiting/models/seed_42/run.pkl'

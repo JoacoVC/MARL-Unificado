@@ -151,9 +151,38 @@ desviación e intervalo de confianza, están en
 
 ## Contenido del repositorio
 
-Se versiona el código, los YAML, la red y las rutas SUMO y los resultados
-agregados del artículo. No se versiona `output/` (más de 1 GB de CSV, modelos
-`.pkl` y figuras), que se regenera con `experimentos.py`, ni el manuscrito en
-`.docx` ni el registro interno de cambios.
+Se versiona el código, los YAML, la red y las rutas SUMO, los resultados
+completos del protocolo (CSV, modelos y estadísticas) y las tablas y figuras
+del artículo. Quedan fuera únicamente el manuscrito en `.docx`, el registro
+interno de cambios y la corrida anterior sin límite de verde.
 
+- `output/experimentos/`: protocolo final completo (~630 MB).
+- `output/_diag_presion_invertida/`: comprobación del signo de la presión.
 - `DOCUMENTO/resultados/`: tablas, figuras y notas generadas desde los CSV.
+
+## Datos para el análisis
+
+Todas las cifras del artículo salen de estos archivos:
+
+- `output/experimentos/resultados.csv`: una fila por método × semilla de
+  entrenamiento × ruta. Columnas: `method`, `architecture`, `reward`,
+  `train_seed`, `test_seed`, `mean_waiting_time` (espera acumulada en
+  vehículos·segundo, media sobre los pasos de la simulación),
+  `mean_stopped`, `mean_speed` y `n_steps`.
+- `output/experimentos/<metodo>/test/model_<s>__route_<r>/run/*.csv`: la serie
+  paso a paso (cada 5 s de simulación) de esa evaluación. Sirve para calcular
+  cualquier métrica derivada: distribuciones, percentiles o ventanas temporales.
+  Columnas: `step`, `system_total_stopped`, `system_total_waiting_time`
+  (suma de la espera de los vehículos presentes, en vehículos·segundo),
+  `system_mean_waiting_time` (espera media por vehículo),
+  `system_mean_speed`, y las mismas tres métricas por cruce
+  (`J17_stopped`, `J17_accumulated_waiting_time`, `J17_average_speed`, e
+  igual para `J18`) más los agregados de `agents_*`.
+- `output/experimentos/<metodo>/train/`: la curva de aprendizaje, un CSV por
+  semilla y episodio.
+- `output/experimentos/baseline__*/`: los controles sobre las mismas rutas.
+- `output/experimentos/estadisticas/`: descriptivos y comparaciones ya
+  calculados, con la misma nomenclatura que `scripts/analisis_estadistico.py`.
+
+El manifest de procedencia (`output/experimentos/manifest.yaml`) registra
+versiones, semillas, pesos y hash de cada ruta, por si hace falta citarlo.
