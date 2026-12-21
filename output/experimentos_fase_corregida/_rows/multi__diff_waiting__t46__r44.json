@@ -1,0 +1,15 @@
+{
+  "method": "multi__diff_waiting",
+  "architecture": "multi",
+  "reward": "diff_waiting",
+  "train_seed": 46,
+  "test_seed": 44,
+  "control": "rl",
+  "optional": false,
+  "mean_waiting_time": 286.84305555555557,
+  "max_stopped": 52.0,
+  "mean_stopped": 21.459027777777777,
+  "mean_waiting_time_per_vehicle": 4.931200184629446,
+  "mean_speed": 5.520706925976866,
+  "n_steps": 1440
+}

@@ -40,8 +40,10 @@ from scipy import stats
 
 
 METRICS = {
-    'mean_waiting_time': 'Espera media total (s)',
-    'mean_stopped': 'Vehículos detenidos (media)',
+    'mean_waiting_time': 'Tiempo total de espera (veh·s)',
+    'max_stopped': 'Máximo de vehículos detenidos (veh)',
+    'mean_stopped': 'Vehículos detenidos (media, veh)',
+    'mean_waiting_time_per_vehicle': 'Espera media por vehículo (s)',
     'mean_speed': 'Velocidad media (m/s)',
 }
 
@@ -530,6 +532,8 @@ def plot_boxplot(df: pd.DataFrame, metric: str, path: str) -> None:
     ax.set_yticks(np.arange(1, len(order) + 1))
     ax.set_yticklabels(order, fontsize=8)
     ax.set_xlabel(METRICS[metric])
+    if metric in ('mean_waiting_time', 'mean_waiting_time_per_vehicle'):
+        ax.set_xscale('log')
     ax.set_title(f'Distribución de {METRICS[metric].lower()} por observación modelo-ruta')
     ax.grid(axis='x', alpha=0.3)
     fig.tight_layout()

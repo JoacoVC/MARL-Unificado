@@ -1,0 +1,15 @@
+{
+  "method": "multi__pressure",
+  "architecture": "multi",
+  "reward": "pressure",
+  "train_seed": 44,
+  "test_seed": 49,
+  "control": "rl",
+  "optional": false,
+  "mean_waiting_time": 13185.00138888889,
+  "max_stopped": 162.0,
+  "mean_stopped": 122.29791666666667,
+  "mean_waiting_time_per_vehicle": 82.27543213515267,
+  "mean_speed": 1.6355845211581557,
+  "n_steps": 1440
+}

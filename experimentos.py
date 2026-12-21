@@ -113,7 +113,11 @@ def summarize_csv(path: str) -> dict:
     df = pd.read_csv(path)
     return {
         'mean_waiting_time': float(df['system_total_waiting_time'].mean()),
+        'max_stopped': float(df['system_total_stopped'].max()),
         'mean_stopped': float(df['system_total_stopped'].mean()),
+        'mean_waiting_time_per_vehicle': float(
+            df['system_mean_waiting_time'].mean()
+        ),
         'mean_speed': float(df['system_mean_speed'].mean()),
         'n_steps': int(len(df)),
     }

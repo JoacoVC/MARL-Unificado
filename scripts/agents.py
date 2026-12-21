@@ -242,8 +242,8 @@ class SarsaAgent(LearningAgent):
                 )
 
     def _phase_vector(self, ts_id: str) -> np.ndarray:
-        # En sumo-rl los últimos n_actions valores son el one-hot de fase.
-        return self.last_obs[ts_id][-self.n_actions:]
+        # En sumo-rl el one-hot de fase son los primeros n_actions valores.
+        return self.last_obs[ts_id][:self.n_actions]
 
     def _extended_observations(self) -> dict:
         extended = {}
