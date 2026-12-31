@@ -5,9 +5,8 @@ material de resultados del proyecto **MARL-Unificado**.
 
 ## `revision_9639/` — Revisión del manuscrito 9639
 
-- **`manuscrito_9639_revisado_anonimo.docx`**: versión revisada del manuscrito
-  9639 para revisión por pares doble ciega (sin bloque de autoría, filiaciones,
-  ORCID ni correo).
+- **`manuscrito_9639_revisado.docx`**: versión revisada del manuscrito
+  9639, con el bloque de autoría, filiaciones, ORCID y correo.
 - **`carta_respuesta_revisores_9639.docx`**: carta de respuesta punto por punto
   al comité editorial y a los revisores.
 - **`registro_cambios_revision_9639.md`**: registro detallado de los cambios
@@ -26,7 +25,7 @@ No forma parte del repositorio y se conserva únicamente en el equipo local:
 
 - `versiones_anteriores/`: versiones previas del manuscrito y registro de
   cambios anterior.
-- `revision_9639/manuscrito_9639_revisado_anonimo_cambios_resaltados.docx`:
+- `revision_9639/manuscrito_9639_revisado_cambios_resaltados.docx`:
   copia del manuscrito revisado con los cambios resaltados en amarillo.
 - `revision_9639/herramientas/`: scripts reproducibles que generan el
   manuscrito y la carta (`generar_manuscrito_9639.py` y

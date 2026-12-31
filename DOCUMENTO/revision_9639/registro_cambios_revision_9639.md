@@ -4,14 +4,14 @@ Fecha: 28 de diciembre de 2026 (archivos reorganizados el 30 de diciembre de 202
 
 - **Versión enviada de referencia:** `DOCUMENTO/versiones_anteriores/00_manuscrito_original_enviado.docx` (copia local, fuera de Git)
 - **Fuente documental revisada:** `DOCUMENTO/versiones_anteriores/03_manuscrito_revisado_antes_revision_9639.docx` (sin modificar)
-- **Versión revisada ciega:** `DOCUMENTO/revision_9639/manuscrito_9639_revisado_anonimo.docx`
-- **Versión revisada con cambios resaltados:** `DOCUMENTO/revision_9639/manuscrito_9639_revisado_anonimo_cambios_resaltados.docx` (copia local, fuera de Git)
+- **Versión revisada:** `DOCUMENTO/revision_9639/manuscrito_9639_revisado.docx`
+- **Versión revisada con cambios resaltados:** `DOCUMENTO/revision_9639/manuscrito_9639_revisado_cambios_resaltados.docx` (copia local, fuera de Git)
 - **Carta de respuesta:** `DOCUMENTO/revision_9639/carta_respuesta_revisores_9639.docx`
 
 > Este registro sustituye, para la versión final revisada, al archivo
 > `DOCUMENTO/versiones_anteriores/04_registro_cambios_revision_anterior.md` (que no se ha modificado). Los archivos
-> originales del proyecto no se tocaron. Los nombres y datos de autoría deberán
-> restablecerse en la versión final no ciega.
+> originales del proyecto no se tocaron. La versión revisada conserva el bloque de
+> autoría, filiaciones, ORCID y correo de la versión fuente.
 
 ## 1. Título, autoría y estructura
 
@@ -27,10 +27,8 @@ Fecha: 28 de diciembre de 2026 (archivos reorganizados el 30 de diciembre de 202
   para ambos semáforos, 16 acciones conjuntas) y **arquitectura
   descentralizada** (dos agentes independientes que observan la fase activa
   del semáforo vecino, 4 acciones por agente).
-- En las dos copias generadas para revisión se elimina el bloque de autoría,
-  filiaciones, ORCID y correo, se vacían las propiedades de autoría del
-  documento y se retiran los hiperenlaces de autoría huérfanos del paquete
-  `.docx`.
+- Se conserva el bloque de autoría, filiaciones, ORCID y correo de la versión
+  fuente en las dos copias generadas para revisión.
 - Se aplican estilos de encabezado y se corrige la jerarquía y numeración de
   secciones:
   - 1 Introducción; 1.1 Estado del arte.
@@ -282,11 +280,10 @@ Fecha: 28 de diciembre de 2026 (archivos reorganizados el 30 de diciembre de 202
   Q-Learning y SARSA», `Prospectiva`, vol. 24, no. 2, 2026, DOI
   `10.15665/q4jsbg56`, disponible en
   `https://ojs.uac.edu.co/index.php/prospectiva/article/view/3868` (el PDF
-  publicado no numera páginas, por lo que no se indica rango de páginas). En las
-  versiones ciegas los autores figuran como «Anonymous»; **en la versión final
-  no ciega deberán restablecerse los nombres completos de los autores de la
-  publicación (J. J. Vergara Cartagena, L. A. Duran Raudales y J. P. Hoyos
-  Sánchez, en el orden de la versión publicada en PDF).**
+  publicado no numera páginas, por lo que no se indica rango de páginas). Se
+  incluyen los nombres completos de los autores de la publicación (J. J.
+  Vergara Cartagena, L. A. Duran Raudales y J. P. Hoyos Sánchez, en el orden de
+  la versión publicada en PDF).
 - Se remapean todas las citas del cuerpo al nuevo orden IEEE y se revisa que
   no queden referencias sin citar ni citas huérfanas.
 
@@ -303,9 +300,9 @@ Fecha: 28 de diciembre de 2026 (archivos reorganizados el 30 de diciembre de 202
 
 ## 12. Archivos generados y verificación
 
-- `manuscrito_9639_revisado_anonimo.docx`: manuscrito revisado sin resaltados,
-  sin bloque de autoría y con propiedades de documento vacías.
-- `manuscrito_9639_revisado_anonimo_cambios_resaltados.docx`: manuscrito revisado con
+- `manuscrito_9639_revisado.docx`: manuscrito revisado sin resaltados, con el
+  bloque de autoría, filiaciones, ORCID y correo de la versión fuente.
+- `manuscrito_9639_revisado_cambios_resaltados.docx`: manuscrito revisado con
   párrafos, celdas y referencias nuevos o modificados resaltados en amarillo
   respecto de la versión enviada; la Tabla 2 aparece resaltada y la Tabla 1
   solo en las celdas corregidas. Sin cambios controlados `w:ins`/`w:del`.
@@ -325,8 +322,8 @@ Fecha: 28 de diciembre de 2026 (archivos reorganizados el 30 de diciembre de 202
     epígrafes (Figuras 1–14).
   - 21 referencias en formato IEEE con numeración `[1]`–`[21]`.
   - Copia limpia sin resaltados; copia resaltada con los cambios esperados.
-  - Sin nombres, ORCID, correo ni afiliaciones en el cuerpo de las copias
-    ciegas; sin cambios en los archivos originales.
+  - Bloque de autoría, filiaciones, ORCID y correo conservado; sin cambios en
+    los archivos originales.
 
 ## 13. Pendientes a cargo de los autores
 
@@ -334,8 +331,5 @@ Fecha: 28 de diciembre de 2026 (archivos reorganizados el 30 de diciembre de 202
    de intereses, CRediT y uso de IA) por la información definitiva.
 2. Crear el depósito Zenodo, obtener el DOI/URL y sustituir los marcadores de
    la Sección 7; completar el paquete con los datos y metadatos definitivos.
-3. Restablecer el bloque de autoría, filiaciones, ORCID, correo y propiedades
-   del documento en la versión final no ciega.
-4. Restablecer los nombres completos de la autocita [19] en la versión final.
-5. Confirmar la licencia del depósito (el borrador recomienda MIT para código
+3. Confirmar la licencia del depósito (el borrador recomienda MIT para código
    y CC BY 4.0 para datos/figuras, a elección de los autores).
