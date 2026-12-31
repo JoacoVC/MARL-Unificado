@@ -312,10 +312,10 @@ Fecha: 28 de diciembre de 2026 (archivos reorganizados el 30 de diciembre de 202
   (Copia local fuera de Git.)
 - `carta_respuesta_revisores_9639.docx`: carta de respuesta punto por punto al comité
   editorial.
-- `herramientas/generar_manuscrito_9639.py` y `herramientas/generar_carta_respuesta_9639.py`: scripts
+- `herramientas/generar_manuscrito_9639.py` y `herramientas/generar_carta_respuesta_9639.py` (carpeta local no incluida en Git): scripts
   reproducibles de generación (requieren las versiones previas conservadas en
   `DOCUMENTO/versiones_anteriores/`, no incluidas en Git).
-- `zenodo/`: borrador del paquete de datos y metadatos para Zenodo
+- `zenodo/` (carpeta local no incluida en Git): borrador del paquete de datos y metadatos para Zenodo
   (`README.md`, `metadata_zenodo.json`, `CITATION.cff`, plantilla de licencia y
   `preparar_paquete.py`, que genera la copia saneada y su
   `MANIFEST_SHA256.csv`).

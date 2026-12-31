@@ -31,5 +31,7 @@ desktop.ini
 # Manuscritos antiguos y copias de trabajo local (no se publican)
 DOCUMENTO/versiones_anteriores/
 DOCUMENTO/revision_9639/manuscrito_9639_revisado_anonimo_cambios_resaltados.docx
+DOCUMENTO/revision_9639/herramientas/
+DOCUMENTO/revision_9639/zenodo/
 DOCUMENTO/.tmp.drive*/
 ~$*.docx

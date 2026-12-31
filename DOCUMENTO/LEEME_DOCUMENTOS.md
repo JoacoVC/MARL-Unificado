@@ -12,14 +12,6 @@ material de resultados del proyecto **MARL-Unificado**.
   al comité editorial y a los revisores.
 - **`registro_cambios_revision_9639.md`**: registro detallado de los cambios
   introducidos respecto de la versión enviada.
-- **`herramientas/`**: scripts reproducibles que generan el manuscrito y la
-  carta:
-  - `generar_manuscrito_9639.py`
-  - `generar_carta_respuesta_9639.py`
-- **`zenodo/`**: borrador del paquete de datos y metadatos para el depósito en
-  Zenodo (`README.md`, `CITATION.cff`, `metadata_zenodo.json`,
-  `LICENSE_MIT_plantilla.txt` y `preparar_paquete.py`). El DOI y los datos de
-  autoría deben completarse antes de crear el depósito.
 
 ## `resultados/`
 
@@ -36,3 +28,10 @@ No forma parte del repositorio y se conserva únicamente en el equipo local:
   cambios anterior.
 - `revision_9639/manuscrito_9639_revisado_anonimo_cambios_resaltados.docx`:
   copia del manuscrito revisado con los cambios resaltados en amarillo.
+- `revision_9639/herramientas/`: scripts reproducibles que generan el
+  manuscrito y la carta (`generar_manuscrito_9639.py` y
+  `generar_carta_respuesta_9639.py`).
+- `revision_9639/zenodo/`: borrador del paquete de datos y metadatos para el
+  depósito en Zenodo (`README.md`, `CITATION.cff`, `metadata_zenodo.json`,
+  `LICENSE_MIT_plantilla.txt` y `preparar_paquete.py`). El DOI y los datos de
+  autoría deben completarse antes de crear el depósito.
