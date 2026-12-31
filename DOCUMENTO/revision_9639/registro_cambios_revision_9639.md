@@ -29,6 +29,13 @@ Fecha: 28 de diciembre de 2026 (archivos reorganizados el 30 de diciembre de 202
   del semáforo vecino, 4 acciones por agente).
 - Se conserva el bloque de autoría, filiaciones, ORCID y correo de la versión
   fuente en las dos copias generadas para revisión.
+- Se establece el orden de autoría José Joaquín Vergara Cartagena, Leober
+  Arturo Duran Raudales y Juan Pablo Hoyos Sánchez, y se reordenan las
+  afiliaciones y ORCID en consecuencia. Se verificó en el registro público de
+  ORCID que cada identificador corresponde a su autor:
+  - José Joaquín Vergara Cartagena: `0009-0002-1609-565X`.
+  - Leober Arturo Duran Raudales: `0009-0005-0650-9056`.
+  - Juan Pablo Hoyos Sánchez: `0000-0002-1844-9127`.
 - Se aplican estilos de encabezado y se corrige la jerarquía y numeración de
   secciones:
   - 1 Introducción; 1.1 Estado del arte.
