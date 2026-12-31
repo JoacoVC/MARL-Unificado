@@ -288,9 +288,9 @@ Fecha: 28 de diciembre de 2026 (archivos reorganizados el 30 de diciembre de 202
   `10.15665/q4jsbg56`, disponible en
   `https://ojs.uac.edu.co/index.php/prospectiva/article/view/3868` (el PDF
   publicado no numera páginas, por lo que no se indica rango de páginas). Se
-  incluyen los nombres completos de los autores de la publicación (J. J.
-  Vergara Cartagena, L. A. Duran Raudales y J. P. Hoyos Sánchez, en el orden de
-  la versión publicada en PDF).
+  emplea el formato de cita de la propia revista para los autores (J. Vergara
+  Cartagena, L. Duran Raudales y J. Hoyos Sánchez, en el orden de la versión
+  publicada en PDF).
 - Se remapean todas las citas del cuerpo al nuevo orden IEEE y se revisa que
   no queden referencias sin citar ni citas huérfanas.
 
