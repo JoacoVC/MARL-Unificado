@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "title": "Control semafórico centralizado y descentralizado con True Online SARSA(λ) en un corredor SUMO de dos intersecciones: código, datos y resultados (Manuscrito 9639)",
+    "upload_type": "software",
+    "publication_date": "[COMPLETAR POR LOS AUTORES: AAAA-MM-DD]",
+    "description": "<p>Depósito de código, configuración, rutas SUMO, resultados, estadísticas, modelos entrenados y figuras del manuscrito 9639: <em>Control semafórico centralizado y descentralizado con True Online SARSA(λ): efecto de la arquitectura y la recompensa en dos intersecciones</em>.</p><p>El estudio compara una arquitectura centralizada (un agente sobre ambos semáforos, 16 acciones conjuntas) y una descentralizada (dos agentes independientes que observan la fase activa del vecino, 4 acciones por agente) bajo tres funciones de recompensa: diferencia de tiempo de espera, presión nativa de sumo-rl y una combinación ponderada. Se usaron cinco semillas de entrenamiento (42–46), diez rutas de evaluación (42–51; cinco vistas y cinco no vistas), cuatro controles de ciclo fijo y Max-Pressure, y un análisis estadístico con Wilcoxon pareado por ruta, corrección de Holm y modelos mixtos.</p><p>Incluye el resultado principal: con la recompensa de diferencia de tiempo de espera, la arquitectura descentralizada redujo la espera total un 13,04 % frente a la centralizada (290,49 vs 334,06 veh·s; p = 0,001953; Holm = 0,0293); con la recompensa combinada no se detectó diferencia (p = 0,9219); la recompensa nativa de presión saturó la red en ambas arquitecturas.</p><p>El depósito contiene los resultados consolidados (350 filas), estadísticas, modelos, configuración, rutas y figuras de publicación. Los CSV crudos del barrido de calibración de pesos no están incluidos; los resultados y superficies de calibración se reportan en el manuscrito. Software: Python 3.10, SUMO 1.29, sumo-rl 1.4.5.</p>",
+    "creators": [
+      {
+        "name": "[COMPLETAR POR LOS AUTORES: Apellido1, Nombre1]",
+        "affiliation": "[COMPLETAR POR LOS AUTORES: Afiliación 1]",
+        "orcid": "[COMPLETAR POR LOS AUTORES: 0000-0000-0000-0000]"
+      },
+      {
+        "name": "[COMPLETAR POR LOS AUTORES: Apellido2, Nombre2]",
+        "affiliation": "[COMPLETAR POR LOS AUTORES: Afiliación 2]",
+        "orcid": "[COMPLETAR POR LOS AUTORES: 0000-0000-0000-0000]"
+      },
+      {
+        "name": "[COMPLETAR POR LOS AUTORES: Apellido3, Nombre3]",
+        "affiliation": "[COMPLETAR POR LOS AUTORES: Afiliación 3]",
+        "orcid": "[COMPLETAR POR LOS AUTORES: 0000-0000-0000-0000]"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "[COMPLETAR POR LOS AUTORES: Apellido, Nombre]",
+        "affiliation": "[COMPLETAR POR LOS AUTORES: Afiliación]",
+        "type": "ContactPerson"
+      }
+    ],
+    "keywords": [
+      "control semafórico",
+      "aprendizaje por refuerzo",
+      "True Online SARSA",
+      "sumo-rl",
+      "SUMO",
+      "TraCI",
+      "sistemas multiagente",
+      "arquitectura centralizada",
+      "arquitectura descentralizada",
+      "eficiencia de la red vial"
+    ],
+    "access_right": "open",
+    "license": "MIT",
+    "language": "spa",
+    "version": "v1.0-revision-9639",
+    "related_identifiers": [
+      {
+        "identifier": "[COMPLETAR POR LOS AUTORES: DOI del artículo o manuscrito]",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-article"
+      }
+    ],
+    "notes": "Borrador de metadatos para Zenodo. Sustituir todos los marcadores [COMPLETAR...] antes de publicar. Licencia propuesta: MIT para código y CC BY 4.0 para datos y figuras (confirmar y añadir archivo LICENSE). El depósito está asociado al Manuscrito 9639; para la revisión doble ciega no divulgar el enlace público hasta que el comité lo indique."
+  }
+}

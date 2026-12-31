@@ -28,8 +28,8 @@ sumo_logs/
 Thumbs.db
 desktop.ini
 
-# Manuscrito y registro de revisión (no se publican)
-DOCUMENTO/Articulo_revisado.docx
-DOCUMENTO/cambios_revision.md
-DOCUMENTO/copia *.docx
+# Manuscritos antiguos y copias de trabajo local (no se publican)
+DOCUMENTO/versiones_anteriores/
+DOCUMENTO/revision_9639/manuscrito_9639_revisado_anonimo_cambios_resaltados.docx
+DOCUMENTO/.tmp.drive*/
 ~$*.docx
